@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+<title>QR Snip</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="14" fill="#111a2e"/>
+      <g fill="#e6edf7"><rect x="12" y="12" width="14" height="14" rx="3"/><rect x="38" y="12" width="14" height="14" rx="3"/><rect x="12" y="38" width="14" height="14" rx="3"/><rect x="38" y="38" width="6" height="6" rx="1.5"/><rect x="46" y="46" width="6" height="6" rx="1.5"/></g>
+      <g fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round"><path d="M5 17V9a4 4 0 0 1 4-4h8"/><path d="M47 5h8a4 4 0 0 1 4 4v8"/><path d="M59 47v8a4 4 0 0 1-4 4h-8"/><path d="M17 59H9a4 4 0 0 1-4-4v-8"/></g>
+    </svg>
+    <div>
+      <h1>QR Snip</h1>
+      <p class="sub">Pindai QR dari layar, langsung buka di browser.</p>
+    </div>
+  </header>
+
+  <button id="snip" class="big primary">Pilih area &amp; pindai QR</button>
+  <p class="hint">atau tekan <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd> kapan saja</p>
+  <p id="hotkeyWarn" class="warn" hidden>Pintasan Ctrl + Shift + Q sedang dipakai aplikasi lain. Gunakan tombol di atas atau ikon tray.</p>
+
+  <section class="opts">
+    <label class="row"><input type="checkbox" id="alwaysDefault"><span>Selalu buka di browser default<small>Lewati pilihan browser</small></span></label>
+    <label class="row"><input type="checkbox" id="autoStart"><span>Jalankan saat Windows menyala<small>Berjalan senyap di tray</small></span></label>
+  </section>
+
+  <footer>Menutup jendela ini membuat QR Snip tetap berjalan di tray (dekat jam). Pilih &ldquo;Keluar&rdquo; di menu tray untuk menutup total.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

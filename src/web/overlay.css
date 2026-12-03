@@ -1,0 +1,6 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #000; cursor: crosshair; user-select: none; }
+canvas { display: block; width: 100vw; height: 100vh; }
+#hint { position: fixed; top: 18px; left: 50%; transform: translateX(-50%); padding: 8px 16px; border-radius: 999px;
+        background: rgba(11,18,32,.88); color: #e6edf7; font: 13px "Segoe UI", system-ui, sans-serif;
+        border: 1px solid rgba(255,255,255,.14); pointer-events: none; white-space: nowrap; }
+#hint.hidden { display: none; }
