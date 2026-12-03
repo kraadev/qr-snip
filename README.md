@@ -2,6 +2,7 @@
   <img src="assets/logo-qrsnip.png" alt="QR Snip logo" width="180">
   <h1>QR Snip</h1>
   <p><strong>Scan QR codes from anywhere on your Windows screen.</strong></p>
+  <p><a href="releases/latest"><strong>Download the latest release / Unduh rilis terbaru</strong></a></p>
   <p>
     <a href="#english">English</a> ·
     <a href="#bahasa-indonesia">Bahasa Indonesia</a>
@@ -37,7 +38,7 @@
 
 #### Download the portable app
 
-Download `QR-Snip-<version>-portable.exe` from the project's **GitHub Releases** and run it. The portable build does not require a separate installer.
+Download `QR-Snip-<version>-portable.exe` from the project's [GitHub Releases](releases/latest) and run it. The portable build does not require a separate installer.
 
 #### Scan a QR code
 
@@ -150,7 +151,7 @@ This project is released under the **MIT License**. See [`LICENSE`](LICENSE) for
 
 #### Unduh aplikasi portable
 
-Unduh `QR-Snip-<versi>-portable.exe` dari bagian **GitHub Releases** proyek, lalu jalankan. Build portable tidak memerlukan installer terpisah.
+Unduh `QR-Snip-<versi>-portable.exe` dari bagian [GitHub Releases](releases/latest) proyek, lalu jalankan. Build portable tidak memerlukan installer terpisah.
 
 #### Pindai QR code
 
